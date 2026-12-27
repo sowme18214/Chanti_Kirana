@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Logo &amp; brand — Lakshmi Sowjanya Kirana</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FFF8E7">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Tammudu+2:wght@400..800&family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Nunito:wght@400..800&family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <style>
+    .brand-tile .logo-lockup .mark-svg { width: clamp(70px, 9vw, 120px); height: clamp(70px, 9vw, 120px); }
+    .brand-tile .logo-lockup .name { font-size: clamp(26px, 3.2vw, 44px); }
+    .brand-tile .logo-lockup .name small { font-size: clamp(10px, 1vw, 14px); }
+    .stacked { text-align: center; display: grid; justify-items: center; gap: 14px; }
+    .stacked .mark-svg { width: 150px; height: 150px; }
+    .stacked b { font-family: var(--font-head); font-weight: 600; font-size: 40px; letter-spacing: -.025em; line-height: 1; }
+    .stacked small { font-family: var(--font-head); font-weight: 500; font-size: 12px; letter-spacing: .22em; text-transform: uppercase; opacity: .72; }
+    .stacked i { font-family: var(--font-serif); font-size: 22px; color: var(--green); }
+    .wa-dp { width: 190px; height: 190px; border-radius: 50%; background: var(--green); display: grid; place-items: center; box-shadow: var(--shadow-2); }
+    .wa-dp .mark-svg { width: 126px; height: 126px; margin-top: 4px; }
+    .font-row { display: grid; grid-template-columns: 200px 1fr; gap: 20px; align-items: baseline; padding: 18px 0; border-bottom: 1px solid var(--sand); }
+    .font-row .mono { color: var(--brown-3); }
+    @media (max-width: 760px) { .font-row { grid-template-columns: 1fr; gap: 6px; } .brand-tile { padding: 50px 20px; } }
+  </style>
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="brand">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-header></div>
+
+  <main id="main">
+    <section class="page-head" data-nav="light">
+      <div class="container">
+        <nav class="crumbs mono" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Logo &amp; brand</span></nav>
+        <div class="page-head-row">
+          <h1 class="d-xl two-tone lines">
+            <span class="ln"><span>Your new logo.</span></span>
+            <span class="ln muted" style="--d:.08s"><span>Simple, warm, yours.</span></span>
+          </h1>
+          <p class="lead reveal" style="--d:.2s;max-width:44ch">A lotus made of grains, rising from a bowl. The lotus is for Lakshmi and good fortune, the grains are for the rice and dals you sell, and the golden petal in the middle is a diya’s flame.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" data-nav="light" style="padding-bottom:40px">
+      <div class="brand-grid" id="brand-tiles">
+        <div class="brand-tile reveal" style="background:var(--cream)">
+          <span class="mono">On cream</span>
+          <div data-lockup="light"></div>
+          <button type="button" class="btn btn-soft dl" data-png="logo-horizontal-cream"><span data-icon="download"></span>PNG</button>
+        </div>
+        <div class="brand-tile reveal on-dark" style="background:var(--earth);border-color:var(--earth)">
+          <span class="mono">On dark</span>
+          <div data-lockup="dark" style="color:var(--cream)"></div>
+          <button type="button" class="btn btn-glass dl" data-png="logo-horizontal-dark"><span data-icon="download"></span>PNG</button>
+        </div>
+        <div class="brand-tile reveal" style="background:var(--cream-2)">
+          <span class="mono">Stacked, with tagline</span>
+          <div class="stacked"><span data-mark="light"></span><b>Lakshmi Sowjanya</b><small>Kirana &amp; General Stores</small><i>Quality is our speciality</i></div>
+          <button type="button" class="btn btn-soft dl" data-png="logo-stacked-cream"><span data-icon="download"></span>PNG</button>
+        </div>
+        <div class="brand-tile reveal" style="background:#fff">
+          <span class="mono">WhatsApp profile photo</span>
+          <div class="wa-dp"><span data-mark="green"></span></div>
+          <button type="button" class="btn btn-green dl" data-png="whatsapp-profile-photo"><span data-icon="download"></span>PNG</button>
+        </div>
+        <div class="brand-tile reveal" style="background:var(--cream)">
+          <span class="mono">Mark only</span>
+          <span data-mark="light" style="width:170px;height:170px;display:block"></span>
+          <div class="dl" style="display:flex;gap:8px">
+            <a class="btn btn-soft" href="assets/brand/logo-mark.svg" download><span data-icon="download"></span>SVG</a>
+            <button type="button" class="btn btn-soft" data-png="logo-mark-transparent"><span data-icon="download"></span>PNG</button>
+          </div>
+        </div>
+        <div class="brand-tile reveal" style="background:var(--turmeric);border-color:var(--turmeric)">
+          <span class="mono">In Telugu</span>
+          <div class="logo-lockup" style="color:var(--brown)"><span data-mark="light"></span><span class="name" style="font-family:'Baloo Tammudu 2';letter-spacing:0;line-height:1.25">లక్ష్మీ సౌజన్య<small style="letter-spacing:.02em;text-transform:none;font-size:15px">కిరాణా &amp; జనరల్ స్టోర్స్</small></span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" data-nav="light" style="padding-top:60px">
+      <div class="container">
+        <div class="sec-head"><h2 class="d-m two-tone"><span>Brand colours.</span><span class="muted">From your brand guide.</span></h2></div>
+        <div class="swatches">
+          <div class="swatch" style="background:#2E7D32;color:#FFF8E7;border-color:#2E7D32"><b>Leaf green</b><span class="mono">#2E7D32 · main</span></div>
+          <div class="swatch" style="background:#F9A825;border-color:#F9A825"><b>Turmeric yellow</b><span class="mono">#F9A825 · accent</span></div>
+          <div class="swatch" style="background:#FFF8E7"><b>Cream</b><span class="mono">#FFF8E7 · background</span></div>
+          <div class="swatch" style="background:#3E2723;color:#FFF8E7;border-color:#3E2723"><b>Dark brown</b><span class="mono">#3E2723 · text</span></div>
+        </div>
+        <div class="sec-head" style="margin-top:80px"><h2 class="d-m two-tone"><span>Fonts.</span><span class="muted">Clear, friendly, a little elegant.</span></h2></div>
+        <div>
+          <div class="font-row"><span class="mono">Poppins · headings</span><span style="font-family:var(--font-head);font-size:38px;font-weight:500;letter-spacing:-.03em">Quality is our speciality</span></div>
+          <div class="font-row"><span class="mono">Nunito · body text</span><span style="font-size:20px">Fair prices, honest weights and friendly service.</span></div>
+          <div class="font-row"><span class="mono">Fraunces italic · accents</span><span class="serif-i" style="font-size:34px">From green fields.</span></div>
+          <div class="font-row"><span class="mono">DM Mono · small labels</span><span class="mono" style="font-size:15px">Open every day · 7 AM – 10 PM</span></div>
+          <div class="font-row"><span class="mono">Baloo Tammudu 2 · Telugu</span><span style="font-family:'Baloo Tammudu 2';font-size:30px">నాణ్యతే మా ప్రత్యేకత</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-footer="no-cta"></div>
+
+  <script src="data/store.js"></script>
+  <script src="data/catalogue.js"></script>
+  <script src="data/photos.js"></script>
+  <script src="data/reviews.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/pages.js"></script>
+  <script>
+    document.querySelectorAll('[data-lockup]').forEach(function (el) { el.innerHTML = LSK.logoLockup(el.dataset.lockup); });
+  </script>
+</body>
+</html>

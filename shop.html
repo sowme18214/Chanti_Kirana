@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title data-te="సరుకులు — లక్ష్మీ సౌజన్య కిరాణా">Shop — Lakshmi Sowjanya Kirana</title>
+  <meta name="description" content="Shop 400+ daily essentials from Lakshmi Sowjanya Kirana, Chagallu: grains, dals, spices, oils, vegetables, dairy, snacks, cleaning, pooja and personal care. Order on WhatsApp. Free delivery above ₹500 within 5 km.">
+  <meta name="theme-color" content="#FFF8E7">
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Tammudu+2:wght@400..800&family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Nunito:wght@400..800&family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>try{if(localStorage.getItem('lsk.lang')==='te')document.documentElement.lang='te'}catch(e){}document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="shop">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div data-header></div>
+
+  <main id="main">
+    <section class="page-head shop-head" data-nav="light">
+      <div class="container">
+        <nav class="crumbs mono" aria-label="Breadcrumb"><a href="index.html" data-te="హోమ్">Home</a><span class="sep">/</span><span data-te="సరుకులు">Shop</span></nav>
+        <div class="page-head-row">
+          <h1 class="d-xl two-tone lines">
+            <span class="ln"><span data-te="నమస్తే! మా దుకాణం.">Namaste! The shop.</span></span>
+            <span class="ln muted" style="--d:.08s"><span data-te="400+ రోజువారీ సరుకులు.">400+ daily essentials.</span></span>
+          </h1>
+          <p class="lead reveal" style="--d:.2s;max-width:40ch" data-te="విభాగం ఎంచుకోండి లేదా వెతకండి. “చేర్చండి” నొక్కి, బ్రాండ్, ఎంత కావాలో ఎంచుకోండి. ₹500 పైన ఉచిత డెలివరీ.">Pick a category or search. Tap “Add”, choose the brand and how much. Free delivery above ₹500.</p>
+        </div>
+        <form class="shop-search big reveal" style="--d:.25s" role="search" action="shop.html">
+          <span data-icon="search"></span>
+          <input class="input" id="shop-q" name="q" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        </form>
+      </div>
+    </section>
+
+    <section class="container shop-cats" id="shop-cats" data-nav="light" aria-labelledby="cats-title">
+      <h2 class="mono sec-mini" id="cats-title"><span data-te="విభాగాల వారీగా">Shop by category</span></h2>
+      <div class="cat-grid cat-grid-shop"></div>
+    </section>
+
+    <section class="container shop-main" id="shop-main" data-nav="light">
+      <div class="cat-tabs" id="cat-tabs" role="group" aria-label="Categories" data-te-aria-label="విభాగాలు" hidden></div>
+      <div class="cat-banner" id="cat-banner" hidden></div>
+      <div class="sub-chips" id="sub-chips" role="group" aria-label="Sub-categories" data-te-aria-label="ఉప విభాగాలు" hidden></div>
+
+      <div class="shop-bar">
+        <div class="shop-bar-in">
+          <h2 class="list-title" id="list-title"></h2>
+          <span class="mono shop-count" id="shop-count" aria-live="polite"></span>
+          <button type="button" class="chip-btn clear-btn" id="shop-clear" hidden></button>
+          <span class="bar-gap"></span>
+          <button type="button" class="chip-btn filter-btn" id="filter-btn" aria-controls="filters"></button>
+          <label class="shop-sort"><span class="sr-only" data-te="వరుస">Sort by</span><span data-icon="sort" class="sort-ic"></span><select class="select" id="shop-sort"></select></label>
+        </div>
+      </div>
+
+      <div class="shop-layout">
+        <aside class="filters fsheet" id="filters" aria-label="Filters" data-te-aria-label="ఫిల్టర్లు"></aside>
+        <div class="results">
+          <div class="pgrid" id="shop-grid"></div>
+          <div class="shop-more" id="shop-more"></div>
+          <div class="request-strip reveal">
+            <span class="rs-ic" data-icon="headset"></span>
+            <div><strong data-te="కావలసినది దొరకలేదా?">Can’t find what you need?</strong><span data-te="చెప్పండి, మేము తెప్పిస్తాం.">Tell us and we will bring it for you.</span></div>
+            <a class="btn btn-turmeric btn-lg" href="support.html#request"><span data-icon="plus"></span><span data-te="కొత్త వస్తువు అడగండి">Request a new item</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-footer></div>
+
+  <script src="data/store.js"></script>
+  <script src="data/catalogue.js"></script>
+  <script src="data/photos.js"></script>
+  <script src="data/reviews.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/fx.js"></script>
+  <script src="assets/js/pages.js"></script>
+</body>
+</html>
