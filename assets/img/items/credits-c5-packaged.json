@@ -1,0 +1,452 @@
+[
+  {
+    "file": "items/instant-noodles.webp",
+    "item": "instant-noodles",
+    "title": "Typical instant noodles (1).jpg",
+    "author": "Ninosan",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Typical_instant_noodles_(1).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/cup-noodles.webp",
+    "item": "cup-noodles",
+    "title": "Mì tôm (cropped).jpg",
+    "author": "Baoothersks",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%AC_t%C3%B4m_(cropped).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/macaroni.webp",
+    "item": "macaroni",
+    "title": "Makaróny.jpg",
+    "author": "Henoslav",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Makar%C3%B3ny.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/pasta.webp",
+    "item": "pasta",
+    "title": "Fusilli bulk.jpg",
+    "author": "Popo le Chien",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fusilli_bulk.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/vermicelli.webp",
+    "item": "vermicelli",
+    "title": "Sindhi vermicelli.jpg",
+    "author": "سونھن راڻي",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sindhi_vermicelli.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/semiya.webp",
+    "item": "semiya",
+    "title": "Semiya.jpg",
+    "author": "Divya Kudua",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Semiya.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/rice-sevai.webp",
+    "item": "rice-sevai",
+    "title": "Rice noodles.jpg",
+    "author": "Tiia Monto",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rice_noodles.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/cornflakes.webp",
+    "item": "cornflakes",
+    "title": "Photo cornflakes.jpg",
+    "author": "sferrario1968",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Photo_cornflakes.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/muesli.webp",
+    "item": "muesli",
+    "title": "Nahrungsmittel 2012-07-08-9499.jpg",
+    "author": "Slick",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Nahrungsmittel_2012-07-08-9499.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/oats.webp",
+    "item": "oats",
+    "title": "Płatki owsiane górskie - marzec 2018.jpg",
+    "author": "Koefbac",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:P%C5%82atki_owsiane_g%C3%B3rskie_-_marzec_2018.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/idli-dosa-mix.webp",
+    "item": "idli-dosa-mix",
+    "title": "Idlis Detatched From Cooker.JPG",
+    "author": "SijiR",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Idlis_Detatched_From_Cooker.JPG",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/upma-mix.webp",
+    "item": "upma-mix",
+    "title": "Vegetable Upma.JPG",
+    "author": "Priya1Iyer",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vegetable_Upma.JPG",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/pongal-mix.webp",
+    "item": "pongal-mix",
+    "title": "Ven pongal with sambar and chutney.jpg",
+    "author": "Shafana jasmine",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ven_pongal_with_sambar_and_chutney.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/gulab-jamun-mix.webp",
+    "item": "gulab-jamun-mix",
+    "title": "Gulabjamun op.jpg",
+    "author": "Wind Hashira",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gulabjamun_op.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/jalebi-mix.webp",
+    "item": "jalebi-mix",
+    "title": "Basavanagudi Kadalekai Parishe (2025) Bangalore (86).jpg",
+    "author": "Gpkp",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Basavanagudi_Kadalekai_Parishe_(2025)_Bangalore_(86).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/custard-powder.webp",
+    "item": "custard-powder",
+    "title": "Vanilla Fruit Custurd.jpg",
+    "author": "Fatimahope",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Vanilla_Fruit_Custurd.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/jelly-crystals.webp",
+    "item": "jelly-crystals",
+    "title": "Jelly (16622182031) (2).jpg",
+    "author": "Ashish Gupta from Noida, India",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Jelly_(16622182031)_(2).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/payasam-mix.webp",
+    "item": "payasam-mix",
+    "title": "Milk kheer.jpg",
+    "author": "Gems Keerthiga",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Milk_kheer.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/tomato-ketchup.webp",
+    "item": "tomato-ketchup",
+    "title": "Ketchup 20160918 181342 (cropped).jpg",
+    "author": "Kim Holger Kelting",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ketchup_20160918_181342_(cropped).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/chilli-sauce.webp",
+    "item": "chilli-sauce",
+    "title": "Tương ớt nhà làm 2018 (4).jpg",
+    "author": "Phương Huy",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:T%C6%B0%C6%A1ng_%E1%BB%9Bt_nh%C3%A0_l%C3%A0m_2018_(4).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/soy-sauce.webp",
+    "item": "soy-sauce",
+    "title": "Soja Sauce zum Sushi (25966205154).jpg",
+    "author": "Tim Reckmann from Hamm, Deutschland",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Soja_Sauce_zum_Sushi_(25966205154).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/mayonnaise.webp",
+    "item": "mayonnaise",
+    "title": "Mayonnaise (1).jpg",
+    "author": "jules",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mayonnaise_(1).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/fruit-jam.webp",
+    "item": "fruit-jam",
+    "title": "Az-Strawberry jam, making by e-citizen (moonsun1981).JPG",
+    "author": "Moonsun1981",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Az-Strawberry_jam,_making_by_e-citizen_(moonsun1981).JPG",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/peanut-butter.webp",
+    "item": "peanut-butter",
+    "title": "PeanutButter.jpg",
+    "author": "PiccoloNamek at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:PeanutButter.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/chocolate-spread.webp",
+    "item": "chocolate-spread",
+    "title": "Schockelasbotterschmir.jpg",
+    "author": "Cornischong at Luxembourgish Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Schockelasbotterschmir.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/honey.webp",
+    "item": "honey",
+    "title": "Runny hunny.jpg",
+    "author": "Scott Bauer, USDA ARS",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/mango-pickle.webp",
+    "item": "mango-pickle",
+    "title": "Aavakaya.JPG",
+    "author": "Bhaskaranaidu",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Aavakaya.JPG",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/lemon-pickle.webp",
+    "item": "lemon-pickle",
+    "title": "Lemon Pickle in Oil.JPG",
+    "author": "Miansari66",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Lemon_Pickle_in_Oil.JPG",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/tomato-pickle.webp",
+    "item": "tomato-pickle",
+    "title": "Tamota Pickile (Red chilli).jpg",
+    "author": "JVRKPRASAD",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tamota_Pickile_(Red_chilli).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/gongura-pickle.webp",
+    "item": "gongura-pickle",
+    "title": "Gongura Pickle.jpg",
+    "author": "Chandu100",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Gongura_Pickle.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/mixed-vegetable-pickle.webp",
+    "item": "mixed-vegetable-pickle",
+    "title": "Indian mixed pickles - Massachusetts.jpg",
+    "author": "Daderot",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Indian_mixed_pickles_-_Massachusetts.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/papad.webp",
+    "item": "papad",
+    "title": "Stack of papadums.jpg",
+    "author": "Windell H. Oskay",
+    "license": "CC BY 2.5",
+    "license_url": "https://creativecommons.org/licenses/by/2.5",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stack_of_papadums.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/vadiyalu.webp",
+    "item": "vadiyalu",
+    "title": "Sabbakki Sandige.jpg",
+    "author": "SindhuM",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Sabbakki_Sandige.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/ready-chutney-powders.webp",
+    "item": "ready-chutney-powders",
+    "title": "Idli Podi.jpg",
+    "author": "Booradleyp1",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Idli_Podi.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/tamarind-paste.webp",
+    "item": "tamarind-paste",
+    "title": "Tamarindepasta.jpg",
+    "author": "Dqfn13",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Tamarindepasta.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/cashew.webp",
+    "item": "cashew",
+    "title": "CASHEW NUTS.jpg",
+    "author": "Ranjithkumar Murugesan",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:CASHEW_NUTS.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/almonds.webp",
+    "item": "almonds",
+    "title": "Almendras en un bol - stonesoup.jpg",
+    "author": "jules / stonesoup",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Almendras_en_un_bol_-_stonesoup.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/pistachio.webp",
+    "item": "pistachio",
+    "title": "Pile of pistachios.jpg",
+    "author": "Alexas_Fotos on Pixabay",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pile_of_pistachios.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/raisins.webp",
+    "item": "raisins",
+    "title": "Pasas.JPG",
+    "author": "Jorge Barrios",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pasas.JPG",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/dates.webp",
+    "item": "dates",
+    "title": "Dried dates 1.jpg",
+    "author": "Oksana Makarenko ( UA-Lora )",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dried_dates_1.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/walnuts.webp",
+    "item": "walnuts",
+    "title": "Walnut kernel photographed in West Bengal, India.jpg",
+    "author": "Billjones94",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Walnut_kernel_photographed_in_West_Bengal,_India.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/figs.webp",
+    "item": "figs",
+    "title": "Fig (Dried).jpg",
+    "author": "Miansari66",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fig_(Dried).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/makhana.webp",
+    "item": "makhana",
+    "title": "Foxnut Makhana - Nawada District - Bihar - 1.jpg",
+    "author": "FacetsOfNonStickPans",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Foxnut_Makhana_-_Nawada_District_-_Bihar_-_1.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/dry-fruit-mix.webp",
+    "item": "dry-fruit-mix",
+    "title": "Zomin quruq mevalari.jpg",
+    "author": "Zoirovna",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Zomin_quruq_mevalari.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/dry-coconut-slices.webp",
+    "item": "dry-coconut-slices",
+    "title": "Kobbari dry.JPG",
+    "author": "Bhaskaranaidu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Kobbari_dry.JPG",
+    "changes": "cropped, resized and colour-adjusted"
+  }
+]

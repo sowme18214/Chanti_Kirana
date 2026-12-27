@@ -1,0 +1,1980 @@
+[
+ {
+  "file": "cat/cleaning.webp",
+  "author": "Daiga Ellaby",
+  "author_url": "https://unsplash.com/@daiga_ellaby",
+  "source_url": "https://unsplash.com/photos/two-brown-spray-bottles-on-brown-table-uooMllXe6gE",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "cat/fresh.webp",
+  "author": "Shyamli Kashyap",
+  "author_url": "https://unsplash.com/@macrosam",
+  "source_url": "https://unsplash.com/photos/a-basket-filled-with-lots-of-different-types-of-vegetables-NNprLZCnHUM",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "cat/general.webp",
+  "author": "Zaki Ahmed",
+  "author_url": "https://unsplash.com/@zakiahmed",
+  "source_url": "https://unsplash.com/photos/a-golden-candle-holder-decorated-with-flowers-and-candles-Mta0hSCrKeY",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "cat/grains.webp",
+  "author": "Rosa Ferreira",
+  "author_url": "https://unsplash.com/@rjdcf",
+  "source_url": "https://unsplash.com/photos/sacks-of-dried-beans-and-grains-NV7JE-epsPg",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "cat/groceries.webp",
+  "author": "Andrea Leon",
+  "author_url": "https://unsplash.com/@reskual",
+  "source_url": "https://unsplash.com/photos/assorted-seed-and-powder-sack-lot-vNrpgkrRtlk",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "cat/packaged.webp",
+  "author": "Luisa Brimble",
+  "author_url": "https://unsplash.com/@luisabrimble",
+  "source_url": "https://unsplash.com/photos/assorted-glass-jars-on-white-wooden-shelf-i-GPyFK_SJg",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "cat/personal-care.webp",
+  "author": "Sophie",
+  "author_url": "https://unsplash.com/@sophiebarrowauthor",
+  "source_url": "https://unsplash.com/photos/a-collection-of-personal-care-products-arranged-on-a-white-surface-o-QHS4pQWtY",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "cat/snacks-drinks.webp",
+  "author": "Jainica Dhingra",
+  "author_url": "https://unsplash.com/@jainica",
+  "source_url": "https://unsplash.com/photos/a-plate-of-food-and-two-cups-of-coffee-JI4bPV3bHQU",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "cat/snacks.webp",
+  "author": "kabir cheema",
+  "author_url": "https://unsplash.com/@kabircheema",
+  "source_url": "https://unsplash.com/photos/samosas-with-green-chili-and-pomegranate-8T9AVksyt7s",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "cat/spices.webp",
+  "author": "Jack Sparrow",
+  "author_url": "https://unsplash.com/@jack5parrow",
+  "source_url": "https://unsplash.com/photos/various-vibrant-spices-in-golden-rimmed-bowls-SyewMmHEvKc",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "hero/hero-1.webp",
+  "author": "Jameson Berrios",
+  "author_url": "https://unsplash.com/@simpoge",
+  "source_url": "https://unsplash.com/photos/various-colorful-spices-piled-high-in-a-market-tfbzEN-GjW4",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "hero/hero-2.webp",
+  "author": "Deepavali Gaind",
+  "author_url": "https://unsplash.com/@deepavalig",
+  "source_url": "https://unsplash.com/photos/a-lush-green-field-with-palm-trees-in-the-background-vYcSyJbL2qw",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "hero/hero-3.webp",
+  "author": "Deepak Adhikari",
+  "author_url": "https://unsplash.com/@deepsadhi",
+  "source_url": "https://unsplash.com/photos/various-colorful-spices-arranged-in-metal-bowls-on-a-tray-SvM3z6WcYO8",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "hero/hero-4.webp",
+  "author": "Hazel J",
+  "author_url": "https://unsplash.com/@hhj8861",
+  "source_url": "https://unsplash.com/photos/rustic-kitchen-with-wooden-shelves-dried-grains-and-burlap-sacks-nv_czQANLgU",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/agarbatti.webp",
+  "author": "Denis Oliveira",
+  "author_url": "https://unsplash.com/@denisolvr",
+  "source_url": "https://unsplash.com/photos/lighted-incense-_12PwFpWZZ0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/ajwain.webp",
+  "author": "Mon Œil",
+  "author_url": "",
+  "title": "Ajowan.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ajowan.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "file": "items/almonds.webp",
+  "author": "jules / stonesoup",
+  "author_url": "",
+  "title": "Almendras en un bol - stonesoup.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Almendras_en_un_bol_-_stonesoup.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "file": "items/areca-nuts.webp",
+  "author": "Sm faysal",
+  "author_url": "",
+  "title": "Whole Areca nut from Bangladesh.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Whole_Areca_nut_from_Bangladesh.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/asafoetida.webp",
+  "author": "Miansari66",
+  "author_url": "",
+  "title": "Heing.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Heing.JPG",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "file": "items/bajra.webp",
+  "author": "Sengai Podhuvan",
+  "author_url": "",
+  "title": "Food grain pearl millet 1.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Food_grain_pearl_millet_1.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/balloons.webp",
+  "author": "Valerie Everett",
+  "author_url": "",
+  "title": "A bunch of balloons.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_bunch_of_balloons.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ {
+  "file": "items/barley.webp",
+  "author": "Sanjay Acharya",
+  "author_url": "",
+  "title": "Barley Seeds with Husk.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Barley_Seeds_with_Husk.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/barnyard-millet.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "A closeup of horse tail millet.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_closeup_of_horse_tail_millet.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/basmati-rice.webp",
+  "author": "Sadik Khalid at Malayalam Wikipedia .",
+  "author_url": "",
+  "title": "ബസുമതി അരി.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E0%B4%AC%E0%B4%B8%E0%B5%81%E0%B4%AE%E0%B4%A4%E0%B4%BF_%E0%B4%85%E0%B4%B0%E0%B4%BF.JPG",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "file": "items/bathing-soap.webp",
+  "author": "Sincerely Media",
+  "author_url": "https://unsplash.com/@sincerelymedia",
+  "source_url": "https://unsplash.com/photos/white-square-soap-on-white-surface-t3iBONcHOyc",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/batteries.webp",
+  "author": "ajay_suresh",
+  "author_url": "",
+  "title": "AA Batteries (51825378856).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:AA_Batteries_(51825378856).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "file": "items/bay-leaf.webp",
+  "author": "Sonja Pauen",
+  "author_url": "",
+  "title": "Indian bay leaf - tejpatta - indisches Lorbeerblatt.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Indian_bay_leaf_-_tejpatta_-_indisches_Lorbeerblatt.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "file": "items/beetroot.webp",
+  "author": "Steffen Bauer SaatPilot",
+  "author_url": "",
+  "title": "Beta vulgaris Detroit 2 (beetroot), cut roots (SaatPilot).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Beta_vulgaris_Detroit_2_(beetroot),_cut_roots_(SaatPilot).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ {
+  "file": "items/besan.webp",
+  "author": "AlexanderVanLoon",
+  "author_url": "",
+  "title": "Gram flour AvL.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gram_flour_AvL.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/betel-leaves.webp",
+  "author": "Advay m",
+  "author_url": "",
+  "title": "Betel leaves (paan leaves).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Betel_leaves_(paan_leaves).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/black-chana.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "Chickpea in black colour.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Chickpea_in_black_colour.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/black-eyed-beans.webp",
+  "author": "Toby Hudson",
+  "author_url": "",
+  "title": "BlackEyedPeas.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:BlackEyedPeas.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/black-pepper.webp",
+  "author": "Parvathisri",
+  "author_url": "",
+  "title": "Indian pepper.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Indian_pepper.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/black-rice.webp",
+  "author": "Sanjay Acharya",
+  "author_url": "",
+  "title": "Black Rice.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Black_Rice.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/boiled-rice.webp",
+  "author": "Luigi Chiesa",
+  "author_url": "",
+  "title": "Riso parboiled.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Riso_parboiled.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ {
+  "file": "items/bombay-rava.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "Rava of Chinna Salem.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rava_of_Chinna_Salem.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/broken-wheat.webp",
+  "author": "Sanjay Acharya",
+  "author_url": "",
+  "title": "Sa-cracked-wheat.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sa-cracked-wheat.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ {
+  "file": "items/brown-rice.webp",
+  "author": "Billjones94",
+  "author_url": "",
+  "title": "Brown rice (whole grain rice) photographed in West Bengal, India.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Brown_rice_(whole_grain_rice)_photographed_in_West_Bengal,_India.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/butter-cookies.webp",
+  "author": "Joceline Painho",
+  "author_url": "https://unsplash.com/@jpainho",
+  "source_url": "https://unsplash.com/photos/a-glass-of-chai-and-biscuits-on-a-white-plate-6ltuZOj-HGM",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/camphor.webp",
+  "author": "carrotmadman6 from Mauritius",
+  "author_url": "",
+  "title": "Camphor (4926772724).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Camphor_(4926772724).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "file": "items/cardamom.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "A aesthetic Cardamom.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_aesthetic_Cardamom.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/carrot.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "\"Aesthetic Carrots\".jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%22Aesthetic_Carrots%22.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/cashew.webp",
+  "author": "Ranjithkumar Murugesan",
+  "author_url": "",
+  "title": "CASHEW NUTS.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:CASHEW_NUTS.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/chana-dal.webp",
+  "author": "Jaspreet Kalsi",
+  "author_url": "https://unsplash.com/@jaspreetsinghkalsi",
+  "source_url": "https://unsplash.com/photos/fG-hTySl7kI",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/chilli-sauce.webp",
+  "author": "Phương Huy",
+  "author_url": "",
+  "title": "Tương ớt nhà làm 2018 (4).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:T%C6%B0%C6%A1ng_%E1%BB%9Bt_nh%C3%A0_l%C3%A0m_2018_(4).jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "file": "items/chocolate-spread.webp",
+  "author": "Cornischong at Luxembourgish Wikipedia",
+  "author_url": "",
+  "title": "Schockelasbotterschmir.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Schockelasbotterschmir.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ {
+  "file": "items/clay-lamps.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "\"Agal ViLakku- Mud Lamps\".jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%22Agal_ViLakku-_Mud_Lamps%22.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/colour-pencils.webp",
+  "author": "Colin",
+  "author_url": "",
+  "title": "Seven Coloured Pencils (sRGB).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Seven_Coloured_Pencils_(sRGB).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/comb.webp",
+  "author": "Crisco 1492",
+  "author_url": "",
+  "title": "Plastic comb, 2015-06-07.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Plastic_comb,_2015-06-07.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/coriander-leaves.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "\"Coriander\".jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%22Coriander%22.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/coriander-powder.webp",
+  "author": "Gaurav Dhwaj Khadka",
+  "author_url": "",
+  "title": "Coriander Powder.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Coriander_Powder.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/coriander-seeds.webp",
+  "author": "GOKALP ISCAN",
+  "author_url": "",
+  "title": "Coriander-233979.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Coriander-233979.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/cornflakes.webp",
+  "author": "sferrario1968",
+  "author_url": "",
+  "title": "Photo cornflakes.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Photo_cornflakes.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/cumin.webp",
+  "author": "Sanjay Acharya",
+  "author_url": "",
+  "title": "Seeds of Cumin.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Seeds_of_Cumin.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/cup-noodles.webp",
+  "author": "Baoothersks",
+  "author_url": "",
+  "title": "Mì tôm (cropped).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:M%C3%AC_t%C3%B4m_(cropped).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/curry-leaves.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "Curry Leaf of Tamilnadu.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Curry_Leaf_of_Tamilnadu.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/custard-powder.webp",
+  "author": "Fatimahope",
+  "author_url": "",
+  "title": "Vanilla Fruit Custurd.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Vanilla_Fruit_Custurd.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/dates.webp",
+  "author": "Oksana Makarenko ( UA-Lora )",
+  "author_url": "",
+  "title": "Dried dates 1.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dried_dates_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/detergent-powder.webp",
+  "author": "HowToGym",
+  "author_url": "https://unsplash.com/@howtogym",
+  "source_url": "https://unsplash.com/photos/scoop-with-white-powder-S9NchuPb79I",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/dish-wash-liquid.webp",
+  "author": "Anna Khromova",
+  "author_url": "https://unsplash.com/@anna_khromova",
+  "source_url": "https://unsplash.com/photos/clean-white-plates-drying-in-a-metal-dish-rack-tfIxn4GW6yU",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/dry-coconut-slices.webp",
+  "author": "Bhaskaranaidu",
+  "author_url": "",
+  "title": "Kobbari dry.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kobbari_dry.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/dry-coconut.webp",
+  "author": "Daiju Azuma",
+  "author_url": "",
+  "title": "Copra.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Copra.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/dry-fruit-mix.webp",
+  "author": "Zoirovna",
+  "author_url": "",
+  "title": "Zomin quruq mevalari.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Zomin_quruq_mevalari.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/dry-ginger.webp",
+  "author": "Piyush Kothari",
+  "author_url": "",
+  "title": "Dry Ginger 1.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Dry_Ginger_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/erasers.webp",
+  "author": "Kaviyadharshini Selvakumar",
+  "author_url": "",
+  "title": "ERASER.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:ERASER.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/fennel.webp",
+  "author": "Biswarup Ganguly",
+  "author_url": "",
+  "title": "Fennel Seeds - Kolkata 2011-11-15 7057 Cropped.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fennel_Seeds_-_Kolkata_2011-11-15_7057_Cropped.JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ {
+  "file": "items/fenugreek.webp",
+  "author": "Miansari66",
+  "author_url": "",
+  "title": "Fenugreek seed.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fenugreek_seed.JPG",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "file": "items/figs.webp",
+  "author": "Miansari66",
+  "author_url": "",
+  "title": "Fig (Dried).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fig_(Dried).jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "file": "items/foxtail-millet.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "An Italian millet (thinai in Tamil).JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:An_Italian_millet_(thinai_in_Tamil).JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/fresh-ginger.webp",
+  "author": "Jeffery Martin",
+  "author_url": "",
+  "title": "Ginger roots in a bin.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ginger_roots_in_a_bin.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/fruit-jam.webp",
+  "author": "Moonsun1981",
+  "author_url": "",
+  "title": "Az-Strawberry jam, making by e-citizen (moonsun1981).JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Az-Strawberry_jam,_making_by_e-citizen_(moonsun1981).JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/garam-masala.webp",
+  "author": "Badagnani",
+  "author_url": "",
+  "title": "Garammasalaphoto.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Garammasalaphoto.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ {
+  "file": "items/garlic.webp",
+  "author": "Suyash.dwivedi",
+  "author_url": "",
+  "title": "लहसुन की कलियां.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E0%A4%B2%E0%A4%B9%E0%A4%B8%E0%A5%81%E0%A4%A8_%E0%A4%95%E0%A5%80_%E0%A4%95%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%82.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/gongura-pickle.webp",
+  "author": "Chandu100",
+  "author_url": "",
+  "title": "Gongura Pickle.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gongura_Pickle.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/gongura.webp",
+  "author": "JVRKPRASAD",
+  "author_url": "",
+  "title": "గోంగూర కట్టలు (2).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:%E0%B0%97%E0%B1%8B%E0%B0%82%E0%B0%97%E0%B1%82%E0%B0%B0_%E0%B0%95%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B0%B2%E0%B1%81_(2).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/green-chillies.webp",
+  "author": "Adityamadhav83",
+  "author_url": "",
+  "title": "Green Chilly at Madhurawada.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Green_Chilly_at_Madhurawada.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/groundnuts.webp",
+  "author": "Zoshua Colah",
+  "author_url": "https://unsplash.com/@zoshuacolah",
+  "source_url": "https://unsplash.com/photos/peanuts-in-burlap-sack-i3GwB_aBui8",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/gulab-jamun-mix.webp",
+  "author": "Wind Hashira",
+  "author_url": "",
+  "title": "Gulabjamun op.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Gulabjamun_op.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/honey.webp",
+  "author": "Scott Bauer, USDA ARS",
+  "author_url": "",
+  "title": "Runny hunny.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "file": "items/horse-gram.webp",
+  "author": "Sanjay Acharya",
+  "author_url": "",
+  "title": "Sa horsegram.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sa_horsegram.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ {
+  "file": "items/idli-dosa-mix.webp",
+  "author": "SijiR",
+  "author_url": "",
+  "title": "Idlis Detatched From Cooker.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Idlis_Detatched_From_Cooker.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/idli-rice.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "A closeup of Idly Rice.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_closeup_of_Idly_Rice.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/instant-noodles.webp",
+  "author": "Ninosan",
+  "author_url": "",
+  "title": "Typical instant noodles (1).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Typical_instant_noodles_(1).jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/iodised-salt.webp",
+  "author": "Josh Massey",
+  "author_url": "https://unsplash.com/@joshuamphotography",
+  "source_url": "https://unsplash.com/photos/white-and-black-granules-in-bwols-eX210KFTYRM",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/jalebi-mix.webp",
+  "author": "Gpkp",
+  "author_url": "",
+  "title": "Basavanagudi Kadalekai Parishe (2025) Bangalore (86).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Basavanagudi_Kadalekai_Parishe_(2025)_Bangalore_(86).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/jelly-crystals.webp",
+  "author": "Ashish Gupta from Noida, India",
+  "author_url": "",
+  "title": "Jelly (16622182031) (2).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jelly_(16622182031)_(2).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "file": "items/kalonji.webp",
+  "author": "Miansari66",
+  "author_url": "",
+  "title": "Kalaungi.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Kalaungi.JPG",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "file": "items/kumkum.webp",
+  "author": "McKay Savage from Chennai, India",
+  "author_url": "",
+  "title": "Red tikka powder.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Red_tikka_powder.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "file": "items/lemon-pickle.webp",
+  "author": "Miansari66",
+  "author_url": "",
+  "title": "Lemon Pickle in Oil.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Lemon_Pickle_in_Oil.JPG",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/lemon.webp",
+  "author": "Sistak from Toyama-ken, Japan",
+  "author_url": "",
+  "title": "Limes Horticulture Agriculture product of India.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Limes_Horticulture_Agriculture_product_of_India.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ {
+  "file": "items/macaroni.webp",
+  "author": "Henoslav",
+  "author_url": "",
+  "title": "Makaróny.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Makar%C3%B3ny.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/maida.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "Maida flour.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Maida_flour.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/maize.webp",
+  "author": "കാക്കര",
+  "author_url": "",
+  "title": "Corn - ചോളം 01.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Corn_-_%E0%B4%9A%E0%B5%8B%E0%B4%B3%E0%B4%82_01.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/makhana.webp",
+  "author": "FacetsOfNonStickPans",
+  "author_url": "",
+  "title": "Foxnut Makhana - Nawada District - Bihar - 1.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Foxnut_Makhana_-_Nawada_District_-_Bihar_-_1.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/mango-pickle.webp",
+  "author": "Bhaskaranaidu",
+  "author_url": "",
+  "title": "Aavakaya.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Aavakaya.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/masoor-dal.webp",
+  "author": "Sanjay Acharya",
+  "author_url": "",
+  "title": "Split Red Lentil.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Split_Red_Lentil.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/mayonnaise.webp",
+  "author": "jules",
+  "author_url": "",
+  "title": "Mayonnaise (1).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mayonnaise_(1).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "file": "items/mint-leaves.webp",
+  "author": "Mangosapiens",
+  "author_url": "",
+  "title": "Fresh Mint leaves.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fresh_Mint_leaves.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/mixed-dal.webp",
+  "author": "jasleen_kaur from USA",
+  "author_url": "",
+  "title": "A mix of split lentils, masoor dal India.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_mix_of_split_lentils,_masoor_dal_India.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ {
+  "file": "items/mixed-vegetable-pickle.webp",
+  "author": "Daderot",
+  "author_url": "",
+  "title": "Indian mixed pickles - Massachusetts.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Indian_mixed_pickles_-_Massachusetts.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/moong-dal.webp",
+  "author": "Cai Fang",
+  "author_url": "https://unsplash.com/@caipod",
+  "source_url": "https://unsplash.com/photos/a-close-up-of-a-bunch-of-yellow-food-d73XVmcJ2LA",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/mosquito-coils.webp",
+  "author": "JIP",
+  "author_url": "",
+  "title": "Mosquito repellent spiral.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mosquito_repellent_spiral.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/muesli.webp",
+  "author": "Slick",
+  "author_url": "",
+  "title": "Nahrungsmittel 2012-07-08-9499.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Nahrungsmittel_2012-07-08-9499.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/mustard-seeds.webp",
+  "author": "Miansari66",
+  "author_url": "",
+  "title": "Mustard black.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mustard_black.JPG",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "file": "items/naphthalene-balls.webp",
+  "author": "Wiki Farazi",
+  "author_url": "",
+  "title": "White coloured mothball (naphthalene ball) 20230315 180901.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:White_coloured_mothball_(naphthalene_ball)_20230315_180901.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/notebooks.webp",
+  "author": "Afonso Vieira",
+  "author_url": "https://unsplash.com/@afonsosv",
+  "source_url": "https://unsplash.com/photos/stack-of-patterned-notebooks-on-table-GFXlmYmPbe0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/oats.webp",
+  "author": "Koefbac",
+  "author_url": "",
+  "title": "Płatki owsiane górskie - marzec 2018.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:P%C5%82atki_owsiane_g%C3%B3rskie_-_marzec_2018.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/onion.webp",
+  "author": "Fredericknoronha",
+  "author_url": "",
+  "title": "Baramati, Maharashtra, India. 14 onions.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Baramati,_Maharashtra,_India._14_onions.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/padlocks.webp",
+  "author": "Jonatan Svensson Glad",
+  "author_url": "",
+  "title": "Padlock infront of isolated white background 01.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Padlock_infront_of_isolated_white_background_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/papad.webp",
+  "author": "Windell H. Oskay",
+  "author_url": "",
+  "title": "Stack of papadums.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Stack_of_papadums.jpg",
+  "license": "CC BY 2.5",
+  "license_url": "https://creativecommons.org/licenses/by/2.5"
+ },
+ {
+  "file": "items/pasta.webp",
+  "author": "Popo le Chien",
+  "author_url": "",
+  "title": "Fusilli bulk.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Fusilli_bulk.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/pasupu.webp",
+  "author": "Kadiv",
+  "author_url": "",
+  "title": "Haldi kunku.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Haldi_kunku.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/payasam-mix.webp",
+  "author": "Gems Keerthiga",
+  "author_url": "",
+  "title": "Milk kheer.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Milk_kheer.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/peanut-butter.webp",
+  "author": "PiccoloNamek at English Wikipedia",
+  "author_url": "",
+  "title": "PeanutButter.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:PeanutButter.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ {
+  "file": "items/peas-dal.webp",
+  "author": "Ranjithkumar Murugesan",
+  "author_url": "",
+  "title": "YELLOW SPLIT PEAS.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:YELLOW_SPLIT_PEAS.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/peeled-garlic.webp",
+  "author": "Fumikas Sagisavas",
+  "author_url": "",
+  "title": "Peeled garlic cloves.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Peeled_garlic_cloves.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/pencils.webp",
+  "author": "Michael Pollak",
+  "author_url": "",
+  "title": "Black pencils (8044155899).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Black_pencils_(8044155899).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "file": "items/pepper-powder.webp",
+  "author": "Nithyasrm",
+  "author_url": "",
+  "title": "Homemade Pepper powder.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Homemade_Pepper_powder.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/pistachio.webp",
+  "author": "Alexas_Fotos on Pixabay",
+  "author_url": "",
+  "title": "Pile of pistachios.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pile_of_pistachios.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/poha.webp",
+  "author": "Ajay Suresh from New York, NY, USA",
+  "author_url": "",
+  "title": "Flattened Rice (Poha) (49684434042).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Flattened_Rice_(Poha)_(49684434042).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "file": "items/pongal-mix.webp",
+  "author": "Shafana jasmine",
+  "author_url": "",
+  "title": "Ven pongal with sambar and chutney.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ven_pongal_with_sambar_and_chutney.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/poppy-seeds.webp",
+  "author": "Maša Sinreih in Valentina Vivod",
+  "author_url": "",
+  "title": "Papaveris semen1.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Papaveris_semen1.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/potato.webp",
+  "author": "Ravi Dwivedi",
+  "author_url": "",
+  "title": "Potatoes from India.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Potatoes_from_India.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/puffed-rice.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "Puffed Rice of Chinna Salem.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Puffed_Rice_of_Chinna_Salem.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/radish.webp",
+  "author": "Steffen Bauer SaatPilot",
+  "author_url": "",
+  "title": "Raphanus sativus Daikon White (white daikon radish) (SaatPilot).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Raphanus_sativus_Daikon_White_(white_daikon_radish)_(SaatPilot).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ {
+  "file": "items/ragi.webp",
+  "author": "Sengai Podhuvan",
+  "author_url": "",
+  "title": "Food grain finger millet.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Food_grain_finger_millet.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/raisins.webp",
+  "author": "Jorge Barrios",
+  "author_url": "",
+  "title": "Pasas.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pasas.JPG",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "file": "items/rajma.webp",
+  "author": "Sanjay Acharya",
+  "author_url": "",
+  "title": "Sa kidneybeans.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sa_kidneybeans.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ {
+  "file": "items/raw-banana.webp",
+  "author": "Bhaskaranaidu",
+  "author_url": "",
+  "title": "AraTi kaayalu.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:AraTi_kaayalu.JPG",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ {
+  "file": "items/raw-rice.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "A closeup scene of Ponni rice.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:A_closeup_scene_of_Ponni_rice.JPG",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/ready-chutney-powders.webp",
+  "author": "Booradleyp1",
+  "author_url": "",
+  "title": "Idli Podi.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Idli_Podi.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/red-chilli-powder.webp",
+  "author": "Towfiqu barbhuiya",
+  "author_url": "https://unsplash.com/@towfiqu999999",
+  "source_url": "https://unsplash.com/photos/red-chili-on-clear-glass-bowl-ul3G99O5oIA",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/red-rice.webp",
+  "author": "Yercaud-elango",
+  "author_url": "",
+  "title": "Red Rice-1-xavier cottage-yercaud-salem-India.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Red_Rice-1-xavier_cottage-yercaud-salem-India.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/rice-flour.webp",
+  "author": "Nithyasrm",
+  "author_url": "",
+  "title": "Picture of homemade Rice flour.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Picture_of_homemade_Rice_flour.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/rice-sevai.webp",
+  "author": "Tiia Monto",
+  "author_url": "",
+  "title": "Rice noodles.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rice_noodles.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/roasted-gram-dal.webp",
+  "author": "Thamizhpparithi Maari",
+  "author_url": "",
+  "title": "Aesthetic Fried Gram.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Aesthetic_Fried_Gram.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/rope.webp",
+  "author": "Andy Beecroft",
+  "author_url": "",
+  "title": "Brand New Rope Coil at Bridlington Harbour - geograph.org.uk - 6890893.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Brand_New_Rope_Coil_at_Bridlington_Harbour_-_geograph.org.uk_-_6890893.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ {
+  "file": "items/sabudana.webp",
+  "author": "Fumikas Sagisavas",
+  "author_url": "",
+  "title": "Big sago pearls.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Big_sago_pearls.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/sacred-thread.webp",
+  "author": "Sntshkumar750",
+  "author_url": "",
+  "title": "Janeu.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Janeu.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/safety-pins.webp",
+  "author": "Jacek Halicki",
+  "author_url": "",
+  "title": "2023 Agrafki.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2023_Agrafki.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/sambar-powder.webp",
+  "author": "Keerthinellikkalaya",
+  "author_url": "",
+  "title": "Sambar powder.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sambar_powder.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/sandal-paste.webp",
+  "author": "Nistha.aslp",
+  "author_url": "",
+  "title": "Chandan peda 01.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Chandan_peda_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/scissors.webp",
+  "author": "Crisco 1492",
+  "author_url": "",
+  "title": "Pair of scissors with black handle, 2015-06-07.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Pair_of_scissors_with_black_handle,_2015-06-07.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/semiya.webp",
+  "author": "Divya Kudua",
+  "author_url": "",
+  "title": "Semiya.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Semiya.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "file": "items/sharpeners.webp",
+  "author": "Dwight Burdette",
+  "author_url": "",
+  "title": "2-Hole Pencil Sharpener.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2-Hole_Pencil_Sharpener.JPG",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ {
+  "file": "items/sona-masoori-rice.webp",
+  "author": "Mehmet Keskin",
+  "author_url": "https://unsplash.com/@keskinlerinmehmet",
+  "source_url": "https://unsplash.com/photos/a-brown-bowl-filled-with-white-rice-on-a-white-surface-fO_YTKB-eh8",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/soy-sauce.webp",
+  "author": "Tim Reckmann from Hamm, Deutschland",
+  "author_url": "",
+  "title": "Soja Sauce zum Sushi (25966205154).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Soja_Sauce_zum_Sushi_(25966205154).jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0"
+ },
+ {
+  "file": "items/soya-beans.webp",
+  "author": "維基小霸王",
+  "author_url": "",
+  "title": "Soybeans 01.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Soybeans_01.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/spinach.webp",
+  "author": "Vijayanrajapuram",
+  "author_url": "",
+  "title": "Palak 3.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Palak_3.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/spring-onion.webp",
+  "author": "Jonathunder",
+  "author_url": "",
+  "title": "GreenOnions.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:GreenOnions.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "items/stapler.webp",
+  "author": "Jacek Halicki",
+  "author_url": "",
+  "title": "2017 Zszywacz biurowy.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:2017_Zszywacz_biurowy.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/star-anise.webp",
+  "author": "Arnaud 25",
+  "author_url": "",
+  "title": "Badiane chinoise.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Badiane_chinoise.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/sugar.webp",
+  "author": "Faran Raufi",
+  "author_url": "https://unsplash.com/@faran_raufi",
+  "source_url": "https://unsplash.com/photos/a-wooden-bowl-filled-with-sugar-on-top-of-a-wooden-table-u_Mwofs_zu0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/sunflower-oil.webp",
+  "author": "Stephanie Sarlos",
+  "author_url": "https://unsplash.com/@studiostephaniesarlos",
+  "source_url": "https://unsplash.com/photos/a-group-of-bottles-filled-with-yellow-liquid-BScSk37FviU",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/sweet-potato.webp",
+  "author": "Rajasekhar1961",
+  "author_url": "",
+  "title": "Rythu Vegetables market, Hyderabad 19.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Rythu_Vegetables_market,_Hyderabad_19.jpg",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ {
+  "file": "items/tamarind-paste.webp",
+  "author": "Dqfn13",
+  "author_url": "",
+  "title": "Tamarindepasta.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tamarindepasta.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/tea-powder.webp",
+  "author": "Nikita Khowala",
+  "author_url": "https://unsplash.com/@nikitakhowala",
+  "source_url": "https://unsplash.com/photos/cup-of-chai-tea-with-spices-and-tea-leaves-P5wfT_V3OmE",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/tomato-ketchup.webp",
+  "author": "Kim Holger Kelting",
+  "author_url": "",
+  "title": "Ketchup 20160918 181342 (cropped).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Ketchup_20160918_181342_(cropped).jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ {
+  "file": "items/tomato-pickle.webp",
+  "author": "JVRKPRASAD",
+  "author_url": "",
+  "title": "Tamota Pickile (Red chilli).jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Tamota_Pickile_(Red_chilli).jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/toor-dal.webp",
+  "author": "Chandan Chaurasia",
+  "author_url": "https://unsplash.com/@chaurasia",
+  "source_url": "https://unsplash.com/photos/J5KMugvdP44",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/toothpaste.webp",
+  "author": "Nik",
+  "author_url": "https://unsplash.com/@helloimnik",
+  "source_url": "https://unsplash.com/photos/a-person-holding-a-toothbrush-with-a-toothpaste-on-it-dWEK4oRZfy0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/turmeric-powder.webp",
+  "author": "iKshana Productions",
+  "author_url": "https://unsplash.com/@ikshanaproductions",
+  "source_url": "https://unsplash.com/photos/a-bowl-of-turmeric-powder-with-roots-and-leaves-FNGJ69dNpck",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/upma-mix.webp",
+  "author": "Priya1Iyer",
+  "author_url": "",
+  "title": "Vegetable Upma.JPG",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Vegetable_Upma.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/vadiyalu.webp",
+  "author": "SindhuM",
+  "author_url": "",
+  "title": "Sabbakki Sandige.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sabbakki_Sandige.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/vermicelli.webp",
+  "author": "سونھن راڻي",
+  "author_url": "",
+  "title": "Sindhi vermicelli.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sindhi_vermicelli.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/walnuts.webp",
+  "author": "Billjones94",
+  "author_url": "",
+  "title": "Walnut kernel photographed in West Bengal, India.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Walnut_kernel_photographed_in_West_Bengal,_India.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/wheat-atta.webp",
+  "author": "Immo Wegmann",
+  "author_url": "https://unsplash.com/@tinkerman",
+  "source_url": "https://unsplash.com/photos/a-wooden-table-topped-with-a-pile-of-flour-next-to-a-spatula-clLNP2Ji80U",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "items/white-chickpeas.webp",
+  "author": "Sanjay Acharya",
+  "author_url": "",
+  "title": "Sa-whitegreen-chickpea.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Sa-whitegreen-chickpea.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ {
+  "file": "items/whole-moong.webp",
+  "author": "Sanjay Acharya",
+  "author_url": "",
+  "title": "Green Mung Beans.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Green_Mung_Beans.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ {
+  "file": "items/whole-urad.webp",
+  "author": "Sanjay Acharya",
+  "author_url": "",
+  "title": "Black gram.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Black_gram.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/"
+ },
+ {
+  "file": "items/yam.webp",
+  "author": "Sengai Podhuvan",
+  "author_url": "",
+  "title": "Edible root SENAI.jpg",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Edible_root_SENAI.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ {
+  "file": "products/agarbatti.webp",
+  "author": "Denis Oliveira",
+  "author_url": "https://unsplash.com/@denisolvr",
+  "source_url": "https://unsplash.com/photos/lighted-incense-_12PwFpWZZ0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/bath-soap.webp",
+  "author": "Sincerely Media",
+  "author_url": "https://unsplash.com/@sincerelymedia",
+  "source_url": "https://unsplash.com/photos/white-square-soap-on-white-surface-t3iBONcHOyc",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/biscuits.webp",
+  "author": "Joceline Painho",
+  "author_url": "https://unsplash.com/@jpainho",
+  "source_url": "https://unsplash.com/photos/a-glass-of-chai-and-biscuits-on-a-white-plate-6ltuZOj-HGM",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/chana-dal.webp",
+  "author": "Jaspreet Kalsi",
+  "author_url": "https://unsplash.com/@jaspreetsinghkalsi",
+  "source_url": "https://unsplash.com/photos/fG-hTySl7kI",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/chilli-powder.webp",
+  "author": "Towfiqu barbhuiya",
+  "author_url": "https://unsplash.com/@towfiqu999999",
+  "source_url": "https://unsplash.com/photos/red-chili-on-clear-glass-bowl-ul3G99O5oIA",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/detergent.webp",
+  "author": "HowToGym",
+  "author_url": "https://unsplash.com/@howtogym",
+  "source_url": "https://unsplash.com/photos/scoop-with-white-powder-S9NchuPb79I",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/dish-wash.webp",
+  "author": "Anna Khromova",
+  "author_url": "https://unsplash.com/@anna_khromova",
+  "source_url": "https://unsplash.com/photos/clean-white-plates-drying-in-a-metal-dish-rack-tfIxn4GW6yU",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/groundnut-oil.webp",
+  "author": "Zoshua Colah",
+  "author_url": "https://unsplash.com/@zoshuacolah",
+  "source_url": "https://unsplash.com/photos/peanuts-in-burlap-sack-i3GwB_aBui8",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/moong-dal.webp",
+  "author": "Cai Fang",
+  "author_url": "https://unsplash.com/@caipod",
+  "source_url": "https://unsplash.com/photos/a-close-up-of-a-bunch-of-yellow-food-d73XVmcJ2LA",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/notebook.webp",
+  "author": "Afonso Vieira",
+  "author_url": "https://unsplash.com/@afonsosv",
+  "source_url": "https://unsplash.com/photos/stack-of-patterned-notebooks-on-table-GFXlmYmPbe0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/rice-sack.webp",
+  "author": "Adrian Gomez",
+  "author_url": "https://unsplash.com/@eidriang",
+  "source_url": "https://unsplash.com/photos/a-sack-full-of-seeds-sitting-on-top-of-a-table--ViJiQk0vBg",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/rice.webp",
+  "author": "Mehmet Keskin",
+  "author_url": "https://unsplash.com/@keskinlerinmehmet",
+  "source_url": "https://unsplash.com/photos/a-brown-bowl-filled-with-white-rice-on-a-white-surface-fO_YTKB-eh8",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/salt.webp",
+  "author": "Josh Massey",
+  "author_url": "https://unsplash.com/@joshuamphotography",
+  "source_url": "https://unsplash.com/photos/white-and-black-granules-in-bwols-eX210KFTYRM",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/sugar.webp",
+  "author": "Faran Raufi",
+  "author_url": "https://unsplash.com/@faran_raufi",
+  "source_url": "https://unsplash.com/photos/a-wooden-bowl-filled-with-sugar-on-top-of-a-wooden-table-u_Mwofs_zu0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/sunflower-oil.webp",
+  "author": "Stephanie Sarlos",
+  "author_url": "https://unsplash.com/@studiostephaniesarlos",
+  "source_url": "https://unsplash.com/photos/a-group-of-bottles-filled-with-yellow-liquid-BScSk37FviU",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/tea-powder.webp",
+  "author": "Nikita Khowala",
+  "author_url": "https://unsplash.com/@nikitakhowala",
+  "source_url": "https://unsplash.com/photos/cup-of-chai-tea-with-spices-and-tea-leaves-P5wfT_V3OmE",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/toor-dal.webp",
+  "author": "Chandan Chaurasia",
+  "author_url": "https://unsplash.com/@chaurasia",
+  "source_url": "https://unsplash.com/photos/J5KMugvdP44",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/toothpaste.webp",
+  "author": "Nik",
+  "author_url": "https://unsplash.com/@helloimnik",
+  "source_url": "https://unsplash.com/photos/a-person-holding-a-toothbrush-with-a-toothpaste-on-it-dWEK4oRZfy0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/turmeric.webp",
+  "author": "iKshana Productions",
+  "author_url": "https://unsplash.com/@ikshanaproductions",
+  "source_url": "https://unsplash.com/photos/a-bowl-of-turmeric-powder-with-roots-and-leaves-FNGJ69dNpck",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "products/wheat-atta.webp",
+  "author": "Immo Wegmann",
+  "author_url": "https://unsplash.com/@tinkerman",
+  "source_url": "https://unsplash.com/photos/a-wooden-table-topped-with-a-pile-of-flour-next-to-a-spatula-clLNP2Ji80U",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "story/scale.webp",
+  "author": "Angelo Casto",
+  "author_url": "https://unsplash.com/@jddartphotographer",
+  "source_url": "https://unsplash.com/photos/a-scale-with-a-bowl-on-top-of-it-i0OUCubcdMU",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "story/shop.webp",
+  "author": "Colin White",
+  "author_url": "https://unsplash.com/@ctw71",
+  "source_url": "https://unsplash.com/photos/a-store-with-a-lot-of-bags-of-food-on-display-Gwf6GRmkT1Y",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "story/village.webp",
+  "author": "RANJIT MIRDHA | Alphawilds.IN",
+  "author_url": "https://unsplash.com/@alphawildsin",
+  "source_url": "https://unsplash.com/photos/tropical-backwaters-with-a-wooden-boat-and-distant-houses-D3BVWixNZAw",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "story/wholesale.webp",
+  "author": "ideadad",
+  "author_url": "https://unsplash.com/@ideadad",
+  "source_url": "https://unsplash.com/photos/photography-of-brown-sock-lot-SoMHwovUDqA",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/bath-hair-oral.webp",
+  "author": "Kate Laine",
+  "author_url": "https://unsplash.com/@kikimora33",
+  "source_url": "https://unsplash.com/photos/a-toothbrush-comb-and-soap-on-a-table-C5NCzb84ZOE",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/biscuits.webp",
+  "author": "Imad 786",
+  "author_url": "https://unsplash.com/@imad8321",
+  "source_url": "https://unsplash.com/photos/a-plate-full-of-biscuits-next-to-a-bowl-of-milk-gTM4OCPPe9Q",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/breakfast.webp",
+  "author": "Susmitha Veganosaurus",
+  "author_url": "https://unsplash.com/@veganosaurus",
+  "source_url": "https://unsplash.com/photos/south-indian-breakfast-with-dosa-idli-CkJBLkGW-zw",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/chips-namkeen.webp",
+  "author": "Sharvina Aathymoolam",
+  "author_url": "https://unsplash.com/@sharvina_1507",
+  "source_url": "https://unsplash.com/photos/a-plate-of-food-sitting-on-a-table-next-to-a-vase-r4-4sQa7HMM",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/chocolates.webp",
+  "author": "Mustafa akın",
+  "author_url": "https://unsplash.com/@msaimakin",
+  "source_url": "https://unsplash.com/photos/a-colorful-assortment-of-various-candies-and-sweets-93Af_IRmXD4",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/cool-drinks.webp",
+  "author": "Imad 786",
+  "author_url": "https://unsplash.com/@imad8321",
+  "source_url": "https://unsplash.com/photos/two-glasses-of-orange-juice-on-a-plate-JWboftOg9FE",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/dairy-eggs.webp",
+  "author": "Mila",
+  "author_url": "https://unsplash.com/@imoflow_me",
+  "source_url": "https://unsplash.com/photos/a-table-with-eggs-and-a-glass-of-milk-hOqoD456uUw",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/dals.webp",
+  "author": "MRS Chimpanzeee",
+  "author_url": "https://unsplash.com/@chimp_9608",
+  "source_url": "https://unsplash.com/photos/legumes-arranged-in-flower-shape-NUcOMsrBSR8",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/dishwash.webp",
+  "author": "Volodymyr Hryshchenko",
+  "author_url": "https://unsplash.com/@lunarts",
+  "source_url": "https://unsplash.com/photos/yellow-sponge-between-two-steel-wools-WU9dA3C4R28",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/dry-fruits.webp",
+  "author": "Hasmik Ghazaryan Olson",
+  "author_url": "https://unsplash.com/@find_something_pretty_everyday",
+  "source_url": "https://unsplash.com/photos/a-display-of-dried-fruits-and-nuts-for-sale-SsGogfrak64",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/floor-cleaning.webp",
+  "author": "Ivan N",
+  "author_url": "https://unsplash.com/@_ivann",
+  "source_url": "https://unsplash.com/photos/a-bunch-of-brooms-that-are-outside-of-a-building-YEUJcQvIKVU",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/flours.webp",
+  "author": "Jasmin Friesen",
+  "author_url": "https://unsplash.com/@jasminnb",
+  "source_url": "https://unsplash.com/photos/a-wooden-bowl-filled-with-white-powder-next-to-a-bottle-of-honey--STVybdfXvE",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/garlic-ginger.webp",
+  "author": "Aalo Lens",
+  "author_url": "https://unsplash.com/@aalolens",
+  "source_url": "https://unsplash.com/photos/ginger-garlic-onions-and-chili-peppers-on-blue-11bAu2GgOcU",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/general-goods.webp",
+  "author": "Federico Bottos",
+  "author_url": "https://unsplash.com/@landscapeplaces",
+  "source_url": "https://unsplash.com/photos/white-bulb-TuAtSs8peoM",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/greens.webp",
+  "author": "Ravi Sharma",
+  "author_url": "https://unsplash.com/@ravinepz",
+  "source_url": "https://unsplash.com/photos/red-tomato-beside-green-leaves-on-brown-wooden-table-QC-lyeRAK8s",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/laundry.webp",
+  "author": "Colin White",
+  "author_url": "https://unsplash.com/@ctw71",
+  "source_url": "https://unsplash.com/photos/a-woman-is-washing-her-clothes-on-the-street-yrO7vehRRVE",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/masalas.webp",
+  "author": "Omkar Mangalekar",
+  "author_url": "https://unsplash.com/@omkar_27",
+  "source_url": "https://unsplash.com/photos/a-bowl-of-food-rENB3sYrNA0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/millets.webp",
+  "author": "Hetc Foods",
+  "author_url": "https://unsplash.com/@hetcfoods",
+  "source_url": "https://unsplash.com/photos/clay-pot-with-white-sorghum-grains-lkSTKTaI_ec",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/noodles.webp",
+  "author": "Karolina Kołodziejczak",
+  "author_url": "https://unsplash.com/@rabbit_in_blue",
+  "source_url": "https://unsplash.com/photos/yellow-pasta-on-white-paper-Mzh95zPmOIM",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/oils-ghee.webp",
+  "author": "M Draa",
+  "author_url": "https://unsplash.com/@nouvellebeautybymarion",
+  "source_url": "https://unsplash.com/photos/clear-glass-jar-with-yellow-liquid-inside-Jp3Z8UPxxPM",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/onion-potato.webp",
+  "author": "KC Shum",
+  "author_url": "https://unsplash.com/@kcshum",
+  "source_url": "https://unsplash.com/photos/red-onions-and-potatoes-in-wooden-bins-I6BvynkRq40",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/pest-control.webp",
+  "author": "Ahmadur Rahman",
+  "author_url": "https://unsplash.com/@armahfuz",
+  "source_url": "https://unsplash.com/photos/mosquito-coil-burning-with-glowing-red-ember-vXBZVHS2wno",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/pickles.webp",
+  "author": "Harshad Khandare",
+  "author_url": "https://unsplash.com/@harshadkhandare",
+  "source_url": "https://unsplash.com/photos/brown-and-white-ceramic-bowl-with-food-JNGQdUcFrCc",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/pooja.webp",
+  "author": "Saurav Kumar",
+  "author_url": "https://unsplash.com/@sauravabc16",
+  "source_url": "https://unsplash.com/photos/a-plate-of-food-that-is-on-a-table-fbuNFyg2cjg",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/powdered-spices.webp",
+  "author": "Tamanna Rumee",
+  "author_url": "https://unsplash.com/@tamanna_rumee",
+  "source_url": "https://unsplash.com/photos/brown-powder-on-silver-spoon-dqVPEGkuR_U",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/rice.webp",
+  "author": "Emma Miller",
+  "author_url": "https://unsplash.com/@littlegemstudio",
+  "source_url": "https://unsplash.com/photos/a-pile-of-rice-sitting-on-top-of-a-wooden-cutting-board-Y0SeiGEl2L4",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/salt-sugar.webp",
+  "author": "Aalo Lens",
+  "author_url": "https://unsplash.com/@aalolens",
+  "source_url": "https://unsplash.com/photos/spoon-pouring-sugar-into-a-bowl-with-flower-5p7kmbw_jWU",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/sauces.webp",
+  "author": "Dennis Klein",
+  "author_url": "https://unsplash.com/@klein3",
+  "source_url": "https://unsplash.com/photos/tomato-and-tomato-puree-with-parsley-in-bowl-FzB_512zvP0",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/skin-care.webp",
+  "author": "Birgith Roosipuu",
+  "author_url": "https://unsplash.com/@msbirgith",
+  "source_url": "https://unsplash.com/photos/a-bottle-of-lotion-on-an-orange-background-gUZv1Fdkfgw",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/stationery.webp",
+  "author": "Kiy Turk",
+  "author_url": "https://unsplash.com/@kiy_turk",
+  "source_url": "https://unsplash.com/photos/pile-of-assorted-color-notebooks-on-brown-wooden-table-WiAxPadtLFQ",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/tea-coffee.webp",
+  "author": "Tirth Patel",
+  "author_url": "https://unsplash.com/@piedcipher",
+  "source_url": "https://unsplash.com/photos/glass-of-masala-chai-on-wood-c9nTmIvehyM",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/vegetables-fruits.webp",
+  "author": "Nithin P John",
+  "author_url": "https://unsplash.com/@iamnithin",
+  "source_url": "https://unsplash.com/photos/low-light-photography-of-pile-of-vegetables-4mTU1ZQMVzQ",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/whole-pulses.webp",
+  "author": "Zoshua Colah",
+  "author_url": "https://unsplash.com/@zoshuacolah",
+  "source_url": "https://unsplash.com/photos/bowls-of-assorted-dried-beans-and-legumes-okSEa77XTS4",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/whole-spices.webp",
+  "author": "VD Photography",
+  "author_url": "https://unsplash.com/@vdphotography",
+  "source_url": "https://unsplash.com/photos/a-plate-with-spices-and-nuts-on-it-1VTEK-sA8w8",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ },
+ {
+  "file": "subs/women-baby.webp",
+  "author": "Mediamodifier",
+  "author_url": "https://unsplash.com/@mediamodifier",
+  "source_url": "https://unsplash.com/photos/babys-white-and-blue-onesie-fdPlZXc-ZwU",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license"
+ }
+]

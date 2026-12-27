@@ -1,0 +1,202 @@
+[
+  {
+    "file": "items/peeled-garlic.webp",
+    "item": "peeled-garlic",
+    "title": "Peeled garlic cloves.jpg",
+    "author": "Fumikas Sagisavas",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Peeled_garlic_cloves.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/dry-ginger.webp",
+    "item": "dry-ginger",
+    "title": "Dry Ginger 1.jpg",
+    "author": "Piyush Kothari",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Dry_Ginger_1.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/garlic.webp",
+    "item": "garlic",
+    "title": "लहसुन की कलियां.jpg",
+    "author": "Suyash.dwivedi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E0%A4%B2%E0%A4%B9%E0%A4%B8%E0%A5%81%E0%A4%A8_%E0%A4%95%E0%A5%80_%E0%A4%95%E0%A4%B2%E0%A4%BF%E0%A4%AF%E0%A4%BE%E0%A4%82.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/fresh-ginger.webp",
+    "item": "fresh-ginger",
+    "title": "Ginger roots in a bin.jpg",
+    "author": "Jeffery Martin",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Ginger_roots_in_a_bin.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/onion.webp",
+    "item": "onion",
+    "title": "Baramati, Maharashtra, India. 14 onions.jpg",
+    "author": "Fredericknoronha",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Baramati,_Maharashtra,_India._14_onions.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/potato.webp",
+    "item": "potato",
+    "title": "Potatoes from India.jpg",
+    "author": "Ravi Dwivedi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Potatoes_from_India.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/sweet-potato.webp",
+    "item": "sweet-potato",
+    "title": "Rythu Vegetables market, Hyderabad 19.jpg",
+    "author": "Rajasekhar1961",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Rythu_Vegetables_market,_Hyderabad_19.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/carrot.webp",
+    "item": "carrot",
+    "title": "\"Aesthetic Carrots\".jpg",
+    "author": "Thamizhpparithi Maari",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%22Aesthetic_Carrots%22.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/beetroot.webp",
+    "item": "beetroot",
+    "title": "Beta vulgaris Detroit 2 (beetroot), cut roots (SaatPilot).jpg",
+    "author": "Steffen Bauer SaatPilot",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Beta_vulgaris_Detroit_2_(beetroot),_cut_roots_(SaatPilot).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/radish.webp",
+    "item": "radish",
+    "title": "Raphanus sativus Daikon White (white daikon radish) (SaatPilot).jpg",
+    "author": "Steffen Bauer SaatPilot",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Raphanus_sativus_Daikon_White_(white_daikon_radish)_(SaatPilot).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/raw-banana.webp",
+    "item": "raw-banana",
+    "title": "AraTi kaayalu.JPG",
+    "author": "Bhaskaranaidu",
+    "license": "Public domain",
+    "license_url": "",
+    "source_url": "https://commons.wikimedia.org/wiki/File:AraTi_kaayalu.JPG",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/yam.webp",
+    "item": "yam",
+    "title": "Edible root SENAI.jpg",
+    "author": "Sengai Podhuvan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Edible_root_SENAI.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/green-chillies.webp",
+    "item": "green-chillies",
+    "title": "Green Chilly at Madhurawada.JPG",
+    "author": "Adityamadhav83",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Green_Chilly_at_Madhurawada.JPG",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/coriander-leaves.webp",
+    "item": "coriander-leaves",
+    "title": "\"Coriander\".jpg",
+    "author": "Thamizhpparithi Maari",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%22Coriander%22.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/mint-leaves.webp",
+    "item": "mint-leaves",
+    "title": "Fresh Mint leaves.jpg",
+    "author": "Mangosapiens",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Fresh_Mint_leaves.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/curry-leaves.webp",
+    "item": "curry-leaves",
+    "title": "Curry Leaf of Tamilnadu.jpg",
+    "author": "Thamizhpparithi Maari",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Curry_Leaf_of_Tamilnadu.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/lemon.webp",
+    "item": "lemon",
+    "title": "Limes Horticulture Agriculture product of India.jpg",
+    "author": "Sistak from Toyama-ken, Japan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Limes_Horticulture_Agriculture_product_of_India.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/spinach.webp",
+    "item": "spinach",
+    "title": "Palak 3.jpg",
+    "author": "Vijayanrajapuram",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Palak_3.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/gongura.webp",
+    "item": "gongura",
+    "title": "గోంగూర కట్టలు (2).jpg",
+    "author": "JVRKPRASAD",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:%E0%B0%97%E0%B1%8B%E0%B0%82%E0%B0%97%E0%B1%82%E0%B0%B0_%E0%B0%95%E0%B0%9F%E0%B1%8D%E0%B0%9F%E0%B0%B2%E0%B1%81_(2).jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  },
+  {
+    "file": "items/spring-onion.webp",
+    "item": "spring-onion",
+    "title": "GreenOnions.jpg",
+    "author": "Jonathunder",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:GreenOnions.jpg",
+    "changes": "cropped, resized and colour-adjusted"
+  }
+]
